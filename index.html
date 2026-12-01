@@ -537,7 +537,7 @@
           <span class="image-id">${file.id.substring(0, 8)}...</span>
         `;
         
-        // Add loading effect to images
+        /* Add loading effect to images
         img.onload = function() {
           console.log("Image loaded successfully:", file.name);
           card.style.opacity = '0';
@@ -547,7 +547,7 @@
             card.style.opacity = '1';
             card.style.transform = 'translateY(0)';
           }, (index % 20) * 50);
-        };
+        }; */
         
         // Add click event to open modal
         img.style.cursor = 'pointer';
