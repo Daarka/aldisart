@@ -8,8 +8,8 @@ Replace these values in `index.html`:
 
 ```javascript
 // 🔧 CONFIGURATION - Replace with your actual values
-const folderId = "1HnGs939Un5no5VSP1eDP7mWIlyKZyWHK"; // Your Google Drive folder ID
-const apiKey = "AIzaSyBas_1uDUYdaRlJdTvnI2rIxmcwK6L-FOA";     // Your Google Drive API key
+const folderId = "1P02nYczsQxdCyGQc6l5TgyAHoNhfASxh"; // Your Google Drive folder ID
+const apiKey = "AIzaSyDyMymmvrxmfL5Gq_TqHs1RoKWYh3jyXx4";     // Your Google Drive API key
 
 // Pagination settings
 let itemsPerPage = 12; // Number of images per page
