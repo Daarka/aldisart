@@ -403,7 +403,7 @@
         pageCount++;
         console.log(`Loading page ${pageCount}...`);
         
-        let currentUrl = `https://www.googleapis.com/drive/v3/files?q='${folderId}'+in+parents&key=${apiKey}&fields=files(id,name,mimeType),nextPageToken&pageSize=1000&orderBy=name`;
+        let currentUrl = `https://www.googleapis.com/drive/v3/files?q='${folderId}'+in+parents&key=${apiKey}&fields=files(id,name,mimeType,description),nextPageToken,nextPageToken&pageSize=1000&orderBy=name`;
         
         if (pageToken) {
           currentUrl += `&pageToken=${pageToken}`;
@@ -509,7 +509,7 @@
         
         const img = document.createElement("img");
         img.src = `https://drive.google.com/uc?export=view&id=${file.id}`;
-        img.alt = file.name;
+        img.alt = file.description;
         img.loading = "lazy"; // Add lazy loading
         
         // Add error handling for images
@@ -528,10 +528,12 @@
         const cardContent = document.createElement("div");
         cardContent.className = "card-content";
         
+        /* thumbnail title */
         const titleDiv = document.createElement("div");
         titleDiv.className = "image-title";
         titleDiv.textContent = file.name.replace(/\.[^/.]+$/, ""); // Remove file extension
         
+        /* subtext on thumbnails */
         const subtitle = document.createElement("div");
         subtitle.className = "image-subtitle";
         subtitle.innerHTML = `
