@@ -531,15 +531,16 @@
         /* thumbnail title */
         const titleDiv = document.createElement("div");
         titleDiv.className = "image-title";
-        titleDiv.textContent = file.description /*file.name.replace(/\.[^/.]+$/, "");*/ // Remove file extension
+        titleDiv.textContent = file.name.replace(/\.[^/.]+$/, ""); // Remove file extension
         
         /* subtext on thumbnails */
         const subtitle = document.createElement("div");
         subtitle.className = "image-subtitle";
         subtitle.innerHTML = `
-          <span>Image #${startIndex + index + 1}</span>
-          <span class="image-id">${file.id.substring(0, 8)}...</span>
-        `;
+          <span>${file.description}</span>
+        `; 
+        /*<span>startIndex + index + 1</span>
+          <span class="image-id">${file.id.substring(0, 8)}...</span>*/
         
         /* Add loading effect to images
         img.onload = function() {
