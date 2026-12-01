@@ -509,7 +509,7 @@
         
         const img = document.createElement("img");
         img.src = `https://drive.google.com/uc?export=view&id=${file.id}`;
-        img.alt = file.description;
+        img.alt = file.name;
         img.loading = "lazy"; // Add lazy loading
         
         // Add error handling for images
@@ -531,7 +531,7 @@
         /* thumbnail title */
         const titleDiv = document.createElement("div");
         titleDiv.className = "image-title";
-        titleDiv.textContent = file.name.replace(/\.[^/.]+$/, ""); // Remove file extension
+        titleDiv.textContent = file.description /*file.name.replace(/\.[^/.]+$/, "");*/ // Remove file extension
         
         /* subtext on thumbnails */
         const subtitle = document.createElement("div");
