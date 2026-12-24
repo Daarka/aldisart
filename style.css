@@ -8,6 +8,14 @@
     --textImgSubLink: #ffc877;
     --textModalCaption: #ffc877;
     --textModalCaptionLink: #ffc877;
+    --textShadow: #0000004d;
+    
+    --cardBG: #ffffff83;
+    --imgBG: #96373733;
+    --imgFrameBG: #f8f9fa00;
+    --boxShadow: #1d00002f;
+
+    --headerOutline: #b80000;
 }
 
 
@@ -38,14 +46,14 @@
       background: none;
       border-radius: 15px;
       backdrop-filter: blur(0px); /* use for nsfw thumbs later */
-      border: 0px solid rgb(184, 0, 0);
+      border: 0px solid var(--headerOutline);
     }
     
     h1 {
       color: var(--textGold);
       font-size: 2.8rem;
       margin-bottom: 10px;
-      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      text-shadow: 2px 2px 4px var(--textShadow);
       letter-spacing: 1px;
       font-weight: 600;
     }
@@ -72,10 +80,10 @@
     }
     
     .image-card {
-      background: rgba(255, 255, 255, 0.514);
+      background: var(--cardBG);
       border-radius: 12px;
       overflow: hidden;
-      box-shadow: 0 1px 8px rgba(29, 0, 0, 0.185);
+      box-shadow: 0 1px 8px var(--boxShadow);
       transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
       position: relative;
       min-width: 240px;
@@ -83,7 +91,7 @@
     
     .image-card:hover {
       transform: none;
-      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+      box-shadow: 0 15px 40px var(--boxShadow);
     }
 
     /* container for the single thumbnail image */
@@ -103,7 +111,7 @@
       object-fit: contain;
       object-position: top left;
       transition: transform 0.4s ease;
-      background: #f8f9fa00;
+      background: var(--imgFrameBG);
       cursor: pointer;
       display: block;
     }
@@ -135,7 +143,7 @@
      font-size: 0.85rem;
      text-decoration: none;
      border-radius: 4px;
-     background: rgba(150, 55, 55, 0.2);
+     background: var(--imgBG);
      padding: 2px 8px;
      white-space: nowrap;
      text-align: right;
