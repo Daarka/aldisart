@@ -1,4 +1,17 @@
-    * {
+:root {
+    --textGold: #ffc877;
+    --textMuted: #ffc877;
+    --textError: #ffc877;
+    --textImgTitle: #ffc877;
+    --textImgCat: #ffc877;
+    --textImgSub: #ffc877;
+    --textImgSubLink: #ffc877;
+    --textModalCaption: #ffc877;
+    --textModalCaptionLink: #ffc877;
+}
+
+
+* {
       margin: 0;
       padding: 0;
       box-sizing: border-box;
@@ -6,10 +19,11 @@
     
     body {
       font-family: "Averia Sans Libre", sans-serif;
-      background: url(https://i.gyazo.com/ef790d3d60e72126c7f712e27d4625eb.png);
+      background: url(https://drive.google.com/thumbnail?id=1o13bro91zq0C_YAldtJz9nGRbs88QzdI&sz=s4000);
       background-attachment: fixed;
+      background-size: 100%; 
       min-height: 100vh;
-      padding: 20px;
+      padding: 0px;
     }
     
     .container {
@@ -20,16 +34,15 @@
     header {
       text-align: center;
       margin-bottom: 40px;
-      padding: 20px;
-      background: #F7F7F7;
+      padding: 20px; 
+      background: none;
       border-radius: 15px;
-      backdrop-filter: blur(10px);
-      border: 1px solid rgb(184, 0, 0);
-      min-width: 370px;
+      backdrop-filter: blur(0px); /* use for nsfw thumbs later */
+      border: 0px solid rgb(184, 0, 0);
     }
     
     h1 {
-      color: #970000;
+      color: var(--textGold);
       font-size: 2.8rem;
       margin-bottom: 10px;
       text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
@@ -38,7 +51,7 @@
     }
     
     .subtitle {
-      color: rgba(95, 0, 0, 0.8);
+      color: var(--textGold);
       font-size: 1.1rem;
       max-width: 600px;
       margin: 0 auto;
@@ -46,7 +59,7 @@
     }
 
     header h2 {
-      color: #970000;
+      color: var(--textGold);
       font-size: 1.5rem;
       margin-top: 5px;
       letter-spacing: 1px;
@@ -107,7 +120,7 @@
     .image-title {
       font-size: 1.1rem;
       font-weight: 600;
-      color: #741515;
+      color: var(--textImgTitle);
       line-height: 1.4;
       white-space: nowrap;
       overflow: hidden;
@@ -118,7 +131,7 @@
     }
 
     .image-category {
-     color: #5a2727;
+     color: var(--textImgCat);
      font-size: 0.85rem;
      text-decoration: none;
      border-radius: 4px;
@@ -130,7 +143,7 @@
     }
     
     .image-subtitle {
-      color: #581919;
+      color: var(--textImgSub);
       font-size: 0.85rem;
       opacity: 0.8;
       display: flex;
@@ -140,7 +153,7 @@
     }
 
     .image-subtitle a {
-      color: #791b1b;
+      color: var(--textImgSubLink);
       text-decoration: none;
       font-weight: 600;
       background: rgba(255,255,255,0.08);
@@ -164,7 +177,7 @@
     
     .loading {
       text-align: center;
-      color: #6d3838;
+      color: var(--textMuted);
       font-size: 1.2rem;
       margin: 50px 0;
     }
@@ -187,7 +200,7 @@
     
     .error-message {
       background: rgba(255,255,255,0.95);
-      color: #9b1414;
+      color: var(--textError);
       padding: 20px;
       border-radius: 15px;
       text-align: center;
@@ -321,7 +334,7 @@
       left: 0;
       right: 0;
       background: linear-gradient(to right, #e2dfdf00,#e2dfdf00, #e2dfdf5d, #e2dfdf,#e2dfdf, #e2dfdf5d, #e2dfdf00,#e2dfdf00);
-      color: #720707;
+      color: var(--textModalCaption);
       padding: 3px;
       text-align: center;
       border-radius: 0 0 10px 10px;
@@ -329,7 +342,7 @@
     }
 
     .modal-stage-caption a {
-      color: rgb(114, 7, 7);
+      color: var(--textModalCaptionLink);
       text-decoration: underline;
       font-weight: 600;
     }
@@ -370,7 +383,7 @@
       left: 0;
       right: 0;
       background: rgb(226, 223, 223);
-      color: rgb(114, 7, 7);
+      color: var(--textModalCaption);
       padding: 15px;
       text-align: center;
       border-bottom-left-radius: 10px;
@@ -387,7 +400,7 @@
     }
 
     .modal-caption a {
-      color: #791b1b;
+      color: var(--textModalCaptionLink);
       text-decoration: none;
       font-weight: 600;
       background: rgba(255,255,255,0.3);
@@ -398,7 +411,7 @@
     }
 
     .modal-caption a:hover {
-      background: rgba(136, 0, 0, 0.2);
+      background: #ffd89d;
       text-decoration: underline;
     }
 
@@ -442,7 +455,7 @@
 
     .loading-more {
       text-align: center;
-      color: #6d3838;
+      color: var(--textMuted);
       font-size: 1rem;
       padding: 20px;
       opacity: 0.8;
